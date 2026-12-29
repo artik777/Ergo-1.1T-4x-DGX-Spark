@@ -1,0 +1,12 @@
+build/
+lib/
+packed/
+packed-*/
+profiles/
+front/target/
+launch/fleet.env
+__pycache__/
+*.pyc
+*.o
+*.so
+.DS_Store
